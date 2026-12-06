@@ -1,8 +1,8 @@
-<a href="https://portfolio.mikelmrad.dev">
-  <img src="https://portfolio.mikelmrad.dev/opengraph-image" alt="Mikel Mrad, Front-End / Full-Stack Developer" width="100%" />
-</a>
+<h1 align="center">Mikel Mrad</h1>
 
-<h3 align="center">Commerce, interfaces, and the details in between.</h3>
+<h3 align="center">Front-End / Full-Stack Developer</h3>
+
+<p align="center">Commerce, interfaces, and the details in between.</p>
 
 <p align="center">
   <a href="https://portfolio.mikelmrad.dev"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-portfolio.mikelmrad.dev-black?style=for-the-badge" /></a>
